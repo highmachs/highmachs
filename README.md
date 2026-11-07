@@ -8,7 +8,7 @@
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=21&pause=1500&color=4DFF88&center=true&vCenter=true&width=700&lines=Cybersecurity%2C+SSDLC+and+Financial+Systems+Research)](https://git.io/typing-svg)
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=20&pause=1500&color=4D79FF&center=true&vCenter=true&width=700&lines=Co-Owner+of+AhiLight)](https://git.io/typing-svg)
 
-## 🔥About Me
+## 🔥 About Me
 
 Software engineer and security enthusiast focused on building secure, scalable, and reliable systems across cybersecurity, finance, and emerging technologies.
 
@@ -16,36 +16,73 @@ My work centers on software engineering, security engineering, system design, au
 
 I am particularly interested in financial infrastructure, autonomous defense systems, quantitative technology, and mission-critical software where reliability and security are essential.
 
+## 🚀 System Architecture & Core Engineering
 
-## 🚀 Current Focus
+<div align="center">
 
-- **Autonomous & Low-Latency Software Systems:** Designing modular, scalable systems with emphasis on determinism, fault tolerance, automation, and security. Inspired by architectures used in trading infrastructure and real-time financial platforms.
-- **Secure SDLC for Financial Applications:** Applying SSDLC practices including threat modeling, secure coding standards, code reviews, and testing pipelines to ensure correctness, integrity, and resilience in fintech and market-facing software.
-- **Market Data & Trading System Foundations:** Exploring software design behind trading engines, market data ingestion, portfolio analytics, order flows, and risk-aware computation with a focus on performance and reliability.
-- **Security Engineering with Adversarial Insight:** Using red team fundamentals, web exploitation, enumeration, and scripting to proactively identify weaknesses and harden production systems, especially in finance-grade environments.
-- **Behavior Analysis & Automated Defense:** Studying attacker behavior through honeypot experiments and translating insights into automated detection, response logic, and defensive controls applicable to financial and enterprise systems.
-- **Risk, Integrity & Future-Ready Security:** Understanding how latency, correctness, data integrity, and security intersect in market-driven systems. Exploring quantum-safe cryptography, defensive exploit research, and AI-assisted security automation.
+<table>
+<tr>
+<th width="33%">⚡ Low-Latency & Quant Systems</th>
+<th width="33%">🛡️ Autonomous Cyber Defense</th>
+<th width="33%">🌐 Distributed & Resilient Infra</th>
+</tr>
+<tr>
+<td valign="top">
 
+- **Sub-microsecond Determinism**: C++20 Limit Order Books & Matching Engines
+- **Time-Series Telemetry**: Real-time tick persistence with QuestDB & SPSC queues
+- **Microstructure Analytics**: Risk-aware computation & deterministic order flows
+- **Memory Safety & Speed**: Rust systems programming & zero-allocation hot paths
+
+</td>
+<td valign="top">
+
+- **SSDLC & Threat Modeling**: STRIDE methodology, secure architecture reviews
+- **Offensive to Defensive**: Web exploitation, adversary emulation & hardening
+- **Automated SOAR**: Honeypot telemetry, behavioral analysis & rapid response
+- **Applied Cryptography**: Integrity verification & post-quantum security awareness
+
+</td>
+<td valign="top">
+
+- **High-Availability Clusters**: Resilient multi-node cluster orchestration
+- **Hardened Linux**: Kali Linux runtime, kernel security tuning & Bash scripting
+- **Database Architecture**: PostgreSQL, SQLite WAL, high-throughput pipelines
+- **Containerization**: Docker, reproducible environments & telemetry
+
+</td>
+</tr>
+</table>
+
+</div>
+
+## ⚡ Featured Engineering Artifacts
+
+<p align="center">
+  <a href="https://github.com/highmachs/ultra-low-latency-limit-order-book">
+    <img src="https://github-readme-stats-highmachs.vercel.app/api/pin/?username=highmachs&repo=ultra-low-latency-limit-order-book&theme=radical&border_color=00ffff&bg_color=0d1117" alt="Ultra Low Latency Order Book" />
+  </a>
+  <a href="https://github.com/highmachs/kerr-blackhole-cpp-visualizer">
+    <img src="https://github-readme-stats-highmachs.vercel.app/api/pin/?username=highmachs&repo=kerr-blackhole-cpp-visualizer&theme=radical&border_color=00ffff&bg_color=0d1117" alt="Kerr Blackhole C++ Visualizer" />
+  </a>
+</p>
 
 ## 📊 Quick Dev Snapshot
 
 <p align="center">
-  <!-- GitHub Stats -->
+  <!-- GitHub Activity Graph -->
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=highmachs&theme=redical&bg_color=0d1117&color=00ffff&line=00ffff&point=c9d1d9&hide_border=true" 
        width="96%"
     />
 </p>
 
 <p align="center">
-  <!-- Streak Stats -->
-  <img src="https://streak-stats.demolab.com?user=highmachs&theme=radical&hide_border=true" width="500" alt="GitHub Streak"/>
-</p>
-
-<p align="center">
-  <!-- Top Languages -->
+  <!-- Streak Stats & Top Languages Side-by-Side -->
+  <img src="https://streak-stats.demolab.com?user=highmachs&theme=radical&hide_border=true" height="195" alt="GitHub Streak"/>
   <img src="https://github-readme-stats-highmachs.vercel.app/api/top-langs/?username=highmachs&layout=pie&theme=radical&count_private=true&langs_count=9&hide=Batchfile,Open%20Policy%20Agent,Smarty,Makefile,Mako&bg_color=0d1117&border_color=00ffff&title_color=00ffff&text_color=c9d1d9&border_radius=10&v=2" 
-    width="30%"
+    height="195"
     style="display: inline-block;" 
+    alt="Top Languages"
     />
 </p>
 
@@ -178,34 +215,41 @@ I am particularly interested in financial infrastructure, autonomous defense sys
 
 </div>
 
-
-## 🌱 Learning & Achievements
+## 🌱 Competitive Programming & Security Labs
 
 <div align="center">
 
 <table>
 <tr>
-<th>Cybersecurity / CTF</th>
-<th>Quant / Competitive Programming</th>
+<th width="50%">💻 Competitive Programming & Algorithmic Problem Solving</th>
+<th width="50%">🛡️ Cybersecurity & CTF Platforms</th>
 </tr>
-
 <tr>
-<td>
+<td align="center" valign="top">
 
-![TryHackMe](https://img.shields.io/badge/TryHackMe-Active-blue)<br>
-![HackTheBox](https://img.shields.io/badge/HackTheBox-Active-green)<br>
-![picoCTF](https://img.shields.io/badge/picoCTF-Active-red)<br>
-![PortSwigger](https://img.shields.io/badge/PortSwigger_Web_Academy-Active-orange)<br>
-![OverTheWire](https://img.shields.io/badge/OverThe_Wire-Wargames-yellow)
+<a href="https://leetcode.com/u/codered05/" target="_blank">
+  <img src="https://leetcard.jacoblin.cool/codered05?theme=dark&font=Fira%20Code&border=00ffff" width="95%" alt="LeetCode Stats" />
+</a>
+<br><br>
+<a href="https://codeforces.com/profile/codered13" target="_blank">
+  <img src="https://codeforces-readme-stats.vercel.app/api/card?username=codered13&theme=radical" width="95%" alt="Codeforces Stats" />
+</a>
+<br><br>
+<a href="https://www.codechef.com" target="_blank"><img src="https://img.shields.io/badge/CodeChef-Competitive_Programming-5B4638?logo=codechef&logoColor=white"></a>
+<a href="https://cses.fi" target="_blank"><img src="https://img.shields.io/badge/CSES-Problem_Set-2F7AE5"></a>
+<a href="https://quantquestions.io" target="_blank"><img src="https://img.shields.io/badge/QuantQuestions.io-Quant_Interview_Prep-8A2BE2"></a>
 
 </td>
-<td>
+<td align="center" valign="top">
 
-![Codeforces](https://img.shields.io/badge/Codeforces-Competitive_Programming-1F8ACB)<br>
-![CodeChef](https://img.shields.io/badge/CodeChef-Competitive_Programming-5B4638)<br>
-![LeetCode](https://img.shields.io/badge/LeetCode-DSA%2FAlgorithms-F89F1B)<br>
-![CSES](https://img.shields.io/badge/CSES-Problem_Set-2F7AE5)<br>
-![QuantQuestions.io](https://img.shields.io/badge/QuantQuestions.io-Quant_Interview_Prep-8A2BE2)
+<a href="https://tryhackme.com/p/TerminatorT800" target="_blank">
+  <img src="https://img.shields.io/badge/TryHackMe-TerminatorT800-red?logo=tryhackme&logoColor=white&style=for-the-badge" alt="TryHackMe Profile" />
+</a>
+<br><br>
+<a href="https://www.hackthebox.com" target="_blank"><img src="https://img.shields.io/badge/HackTheBox-Active-green?logo=hackthebox&logoColor=white"></a><br><br>
+<a href="https://picoctf.org" target="_blank"><img src="https://img.shields.io/badge/picoCTF-Active-red"></a><br><br>
+<a href="https://portswigger.net/web-security" target="_blank"><img src="https://img.shields.io/badge/PortSwigger_Web_Academy-Active-orange?logo=portswigger&logoColor=white"></a><br><br>
+<a href="https://overthewire.org" target="_blank"><img src="https://img.shields.io/badge/OverThe_Wire-Wargames-yellow"></a>
 
 </td>
 </tr>
@@ -213,26 +257,17 @@ I am particularly interested in financial infrastructure, autonomous defense sys
 
 </div>
 
+## 🖥️ System Status & Telemetry
 
-## 📚 Current Learning Journey
-- Advanced Python, C++, and Systems Programming
-- Secure Software Development Lifecycle (SSDLC)
-- Web Application Security & API Security
-- Threat Detection and Incident Analysis
-- Trading Systems & Market Infrastructure
-- Distributed Systems Fundamentals
-- Quantitative Development Concepts
-- Security Automation & Tooling
-- Adversarial Analysis & Exploit Research
-- Applied Cryptography Fundamentals
-  
-## 🎯 Areas of Focus
-* Cybersecurity Research
-* Software Architecture
-* Financial Technology
-* Quantitative Systems
-* Space Technology
-* Open Source Development
+```bash
+highmachs@ahilight-node:~$ ./system-telemetry --verbose
+[+] Node Identity    : highmachs / AhiLight Core
+[+] Active Runtime   : Rust (Nightly), C++23, Go, Python 3.12+
+[+] Kernel / OS      : Kali Linux / Linux 6.x hardened-rt
+[+] Primary Engines  : Ultra-Low-Latency Order Books, Deterministic SPSC Queues
+[+] Storage & Metrics: QuestDB (Time-Series), PostgreSQL, SQLite (WAL)
+[+] Defense Protocol : STRIDE Threat Modeling, Red-Team Automation, Honeypot Telemetry
+[+] Current Status   : Engineering resilient systems. Knowledge compounds like capital.
+```
 
-  
 > “This world is rotten, and those who are making it rot deserve to vanish! Someone has to do it, so why not me? ... I can do it! In fact... I'm the only one who can! I'll do it. I'll change the world....” – Light Yagami (God of the New World)

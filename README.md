@@ -67,7 +67,7 @@ I am particularly interested in financial infrastructure, autonomous defense sys
 <td>Data Structures & Algorithms</td>
 <td>Secure Coding Practices</td>
 <td>
-<img src="https://img.shields.io/badge/Python-80%25-yellowgreen?logo=python&logoColor=white">
+<img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white">
 </td>
 </tr>
 
@@ -84,7 +84,8 @@ I am particularly interested in financial infrastructure, autonomous defense sys
 <td>Backend Development (APIs, Services)</td>
 <td>Vulnerability Assessment</td>
 <td>
-<img src="https://img.shields.io/badge/Java-ED8B00?logo=java&logoColor=white"> (Foundational)
+<img src="https://img.shields.io/badge/Rust-000000?logo=rust&logoColor=white"><br>
+<img src="https://img.shields.io/badge/Go-00ADD8?logo=go&logoColor=white">
 </td>
 </tr>
 
@@ -92,7 +93,7 @@ I am particularly interested in financial infrastructure, autonomous defense sys
 <td>System Design & Architecture</td>
 <td>Web Application Security</td>
 <td>
-<img src="https://img.shields.io/badge/Bash-60%25-blue?logo=gnu-bash&logoColor=white">
+<img src="https://img.shields.io/badge/Bash-4EAA25?logo=gnu-bash&logoColor=white">
 </td>
 </tr>
 
@@ -100,8 +101,9 @@ I am particularly interested in financial infrastructure, autonomous defense sys
 <td>Database Design & Querying</td>
 <td>Secure Authentication & Authorization</td>
 <td>
-<img src="https://img.shields.io/badge/SQL-336791?logo=postgresql&logoColor=white"><br>
-<img src="https://img.shields.io/badge/SQLite-07405E?logo=sqlite&logoColor=white">
+<img src="https://img.shields.io/badge/PostgreSQL-336791?logo=postgresql&logoColor=white"><br>
+<img src="https://img.shields.io/badge/SQLite-07405E?logo=sqlite&logoColor=white"><br>
+<img src="https://img.shields.io/badge/QuestDB-D13060?logo=questdb&logoColor=white">
 </td>
 </tr>
 
@@ -109,7 +111,7 @@ I am particularly interested in financial infrastructure, autonomous defense sys
 <td>Concurrency & Process Basics</td>
 <td>Incident Analysis & Response</td>
 <td>
-<img src="https://img.shields.io/badge/Linux-000000?logo=linux&logoColor=white">
+<img src="https://img.shields.io/badge/Kali_Linux-557C94?logo=kali-linux&logoColor=white">
 </td>
 </tr>
 

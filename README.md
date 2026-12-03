@@ -6,7 +6,7 @@
 
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=18&pause=1500&color=FF4D4D&center=true&vCenter=true&width=700&lines=Secure+Autonomous+Systems+%26+Quant+Finance+Infrastructure)](https://git.io/typing-svg)
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=21&pause=1500&color=4DFF88&center=true&vCenter=true&width=700&lines=Cybersecurity%2C+SSDLC+and+Financial+Systems+Research)](https://git.io/typing-svg)
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=20&pause=1500&color=4D79FF&center=true&vCenter=true&width=700&lines=Co-Owner+of+AhiLight)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=20&pause=1500&color=4D79FF&center=true&vCenter=true&width=700&lines=AhiXLight)](https://git.io/typing-svg)
 
 ## 🔥 About Me
 
@@ -22,33 +22,46 @@ I am particularly interested in financial infrastructure, autonomous defense sys
 
 <table>
 <tr>
-<th width="33%">⚡ Low-Latency & Quant Systems</th>
-<th width="33%">🛡️ Autonomous Cyber Defense</th>
-<th width="33%">🌐 Distributed & Resilient Infra</th>
+<th width="50%">⚡ Low-Latency & Quant Systems</th>
+<th width="50%">🛡️ Autonomous Cyber Defense</th>
 </tr>
 <tr>
 <td valign="top">
 
-- **Sub-microsecond Determinism**: C++20 Limit Order Books & Matching Engines
-- **Time-Series Telemetry**: Real-time tick persistence with QuestDB & SPSC queues
-- **Microstructure Analytics**: Risk-aware computation & deterministic order flows
-- **Memory Safety & Speed**: Rust systems programming & zero-allocation hot paths
+- **Sub-microsecond Determinism**: C++20/23 Limit Order Books, Matching Engines & NSE Pre-Open Call-Auction Simulators (`SHA-256` replay)
+- **Memory-Layout & Cache Profiling**: Clang AST + PDB/DWARF field attribution & statistical patch validation (`CacheSculptor`)
+- **Quantitative Derivatives & Surfaces**: Real-time SVI implied-volatility surface calibration, Greeks heatmaps & dispersion analytics
+- **High-Throughput Market Data**: Rust/C++ SPSC lock-free queues, QuestDB tick persistence & NSE data pipelines
 
 </td>
 <td valign="top">
 
-- **SSDLC & Threat Modeling**: STRIDE methodology, secure architecture reviews
-- **Offensive to Defensive**: Web exploitation, adversary emulation & hardening
-- **Automated SOAR**: Honeypot telemetry, behavioral analysis & rapid response
-- **Applied Cryptography**: Integrity verification & post-quantum security awareness
+- **SSDLC & Threat Modeling**: STRIDE methodology, vendor security & autonomous threat intelligence (`Tesseract`)
+- **Automated Bug Bounty & Recon**: End-to-end offensive workflow automation & attack surface mapping (`Predator`)
+- **Autonomous SOAR**: Enhanced SOAR orchestration, honeypot telemetry, behavioral analysis & rapid response (`CyberFortress`)
+- **Applied Cryptography**: Replay integrity verification, hardened auth & post-quantum security awareness
+
+</td>
+</tr>
+<tr>
+<th width="50%">🌐 Backend, Distributed & Resilient Infra</th>
+<th width="50%">🤖 AI Systems, Agents & Local LLMs</th>
+</tr>
+<tr>
+<td valign="top">
+
+- **Modular Backend Architecture**: FastAPI modular monoliths, REST APIs, DB migrations & Next.js App Router full-stack systems
+- **High-Availability Clusters**: Multi-node cluster orchestration & distributed systems in Go & TypeScript (`ET-Cluster`, `SkyNetCluster`, `NetFusion`)
+- **Database & Storage Engineering**: PostgreSQL, SQLite WAL, QuestDB time-series & high-throughput data pipelines
+- **Hardened Linux & Containers**: Kali Linux runtime, kernel security tuning, Bash automation & reproducible Docker environments
 
 </td>
 <td valign="top">
 
-- **High-Availability Clusters**: Resilient multi-node cluster orchestration
-- **Hardened Linux**: Kali Linux runtime, kernel security tuning & Bash scripting
-- **Database Architecture**: PostgreSQL, SQLite WAL, high-throughput pipelines
-- **Containerization**: Docker, reproducible environments & telemetry
+- **Agentic Reverse Engineering**: Autonomous multi-agent binary & application behavior analysis workflows
+- **Local LLM Inference & Tooling**: Self-hosted model orchestration & local AI pipelines powered by **Ollama**
+- **Temporal ML & Predictive Pipelines**: ML-driven financial/auction modeling & risk-scoring systems (`AuctionLab`)
+- **AI Workflow Automation**: Automated orchestration pipelines, n8n workflow hubs & LLM-assisted engineering
 
 </td>
 </tr>
@@ -59,31 +72,24 @@ I am particularly interested in financial infrastructure, autonomous defense sys
 ## ⚡ Featured Engineering Artifacts
 
 <p align="center">
-  <a href="https://github.com/highmachs/ultra-low-latency-limit-order-book">
-    <img src="https://github-readme-stats-highmachs.vercel.app/api/pin/?username=highmachs&repo=ultra-low-latency-limit-order-book&theme=radical&border_color=00ffff&bg_color=0d1117" alt="Ultra Low Latency Order Book" />
+  <a href="https://github.com/highmachs/CacheSculptor">
+    <img src="https://github-readme-stats-highmachs.vercel.app/api/pin/?username=highmachs&repo=CacheSculptor&theme=radical&border_color=00ffff&bg_color=0d1117" alt="CacheSculptor" />
   </a>
-  <a href="https://github.com/highmachs/kerr-blackhole-cpp-visualizer">
-    <img src="https://github-readme-stats-highmachs.vercel.app/api/pin/?username=highmachs&repo=kerr-blackhole-cpp-visualizer&theme=radical&border_color=00ffff&bg_color=0d1117" alt="Kerr Blackhole C++ Visualizer" />
+  <a href="https://github.com/highmachs/AuctionLab">
+    <img src="https://github-readme-stats-highmachs.vercel.app/api/pin/?username=highmachs&repo=AuctionLab&theme=radical&border_color=00ffff&bg_color=0d1117" alt="AuctionLab" />
   </a>
 </p>
 
 ## 📊 Quick Dev Snapshot
 
 <p align="center">
-  <!-- GitHub Activity Graph -->
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=highmachs&theme=redical&bg_color=0d1117&color=00ffff&line=00ffff&point=c9d1d9&hide_border=true" 
-       width="96%"
-    />
+  <!-- Top Languages -->
+  <img src="https://github-readme-stats-highmachs.vercel.app/api/top-langs/?username=highmachs&layout=pie&theme=radical&count_private=true&langs_count=9&hide=Batchfile,Open%20Policy%20Agent,Smarty,Makefile,Mako&bg_color=0d1117&border_color=00ffff&title_color=00ffff&text_color=c9d1d9&border_radius=10&v=2" alt="Top Languages" />
 </p>
 
 <p align="center">
-  <!-- Streak Stats & Top Languages Side-by-Side -->
-  <img src="https://streak-stats.demolab.com?user=highmachs&theme=radical&hide_border=true" height="195" alt="GitHub Streak"/>
-  <img src="https://github-readme-stats-highmachs.vercel.app/api/top-langs/?username=highmachs&layout=pie&theme=radical&count_private=true&langs_count=9&hide=Batchfile,Open%20Policy%20Agent,Smarty,Makefile,Mako&bg_color=0d1117&border_color=00ffff&title_color=00ffff&text_color=c9d1d9&border_radius=10&v=2" 
-    height="195"
-    style="display: inline-block;" 
-    alt="Top Languages"
-    />
+  <!-- Streak & Total Contributions -->
+  <img src="https://streak-stats.demolab.com?user=highmachs&theme=radical&hide_border=true" alt="GitHub Streak" />
 </p>
 
 ⏳ **Profile Views Counter**  
@@ -165,7 +171,8 @@ I am particularly interested in financial infrastructure, autonomous defense sys
 <td>Modular & Scalable Code Design</td>
 <td>Defensive Automation</td>
 <td>
-<img src="https://img.shields.io/badge/Docker-Basic-2496ED?logo=docker&logoColor=white">
+<img src="https://img.shields.io/badge/Docker-Basic-2496ED?logo=docker&logoColor=white"><br>
+<img src="https://img.shields.io/badge/Ollama-000000?logo=ollama&logoColor=white">
 </td>
 </tr>
 
@@ -227,29 +234,20 @@ I am particularly interested in financial infrastructure, autonomous defense sys
 <tr>
 <td align="center" valign="top">
 
-<a href="https://leetcode.com/u/codered05/" target="_blank">
-  <img src="https://leetcard.jacoblin.cool/codered05?theme=dark&font=Fira%20Code&border=00ffff" width="95%" alt="LeetCode Stats" />
-</a>
-<br><br>
-<a href="https://codeforces.com/profile/codered13" target="_blank">
-  <img src="https://codeforces-readme-stats.vercel.app/api/card?username=codered13&theme=radical" width="95%" alt="Codeforces Stats" />
-</a>
-<br><br>
-<a href="https://www.codechef.com" target="_blank"><img src="https://img.shields.io/badge/CodeChef-Competitive_Programming-5B4638?logo=codechef&logoColor=white"></a>
-<a href="https://cses.fi" target="_blank"><img src="https://img.shields.io/badge/CSES-Problem_Set-2F7AE5"></a>
-<a href="https://quantquestions.io" target="_blank"><img src="https://img.shields.io/badge/QuantQuestions.io-Quant_Interview_Prep-8A2BE2"></a>
+<a href="https://leetcode.com" target="_blank"><img src="https://img.shields.io/badge/LeetCode-261_Solved_%7C_Active-FFA116?logo=leetcode&logoColor=white&style=for-the-badge" alt="LeetCode Status" /></a><br><br>
+<a href="https://codeforces.com" target="_blank"><img src="https://img.shields.io/badge/Codeforces-257_Solved_%7C_Pupil_(Max)_%7C_Active-1F8ACB?logo=codeforces&logoColor=white&style=for-the-badge" alt="Codeforces Status" /></a><br><br>
+<a href="https://www.codechef.com" target="_blank"><img src="https://img.shields.io/badge/CodeChef-Competitive_Programming-5B4638?logo=codechef&logoColor=white&style=for-the-badge" alt="CodeChef Status" /></a><br><br>
+<a href="https://cses.fi" target="_blank"><img src="https://img.shields.io/badge/CSES-Problem_Set-2F7AE5?style=for-the-badge" alt="CSES Status" /></a><br><br>
+<a href="https://quantquestions.io" target="_blank"><img src="https://img.shields.io/badge/QuantQuestions.io-Quant_Interview_Prep-8A2BE2?style=for-the-badge" alt="QuantQuestions.io Status" /></a>
 
 </td>
 <td align="center" valign="top">
 
-<a href="https://tryhackme.com/p/TerminatorT800" target="_blank">
-  <img src="https://img.shields.io/badge/TryHackMe-TerminatorT800-red?logo=tryhackme&logoColor=white&style=for-the-badge" alt="TryHackMe Profile" />
-</a>
-<br><br>
-<a href="https://www.hackthebox.com" target="_blank"><img src="https://img.shields.io/badge/HackTheBox-Active-green?logo=hackthebox&logoColor=white"></a><br><br>
-<a href="https://picoctf.org" target="_blank"><img src="https://img.shields.io/badge/picoCTF-Active-red"></a><br><br>
-<a href="https://portswigger.net/web-security" target="_blank"><img src="https://img.shields.io/badge/PortSwigger_Web_Academy-Active-orange?logo=portswigger&logoColor=white"></a><br><br>
-<a href="https://overthewire.org" target="_blank"><img src="https://img.shields.io/badge/OverThe_Wire-Wargames-yellow"></a>
+<a href="https://tryhackme.com" target="_blank"><img src="https://img.shields.io/badge/TryHackMe-Active-red?logo=tryhackme&logoColor=white&style=for-the-badge" alt="TryHackMe Status" /></a><br><br>
+<a href="https://www.hackthebox.com" target="_blank"><img src="https://img.shields.io/badge/HackTheBox-Active-green?logo=hackthebox&logoColor=white&style=for-the-badge" alt="HackTheBox Status" /></a><br><br>
+<a href="https://picoctf.org" target="_blank"><img src="https://img.shields.io/badge/picoCTF-Active-red?style=for-the-badge" alt="picoCTF Status" /></a><br><br>
+<a href="https://portswigger.net/web-security" target="_blank"><img src="https://img.shields.io/badge/PortSwigger_Web_Academy-Active-orange?logo=portswigger&logoColor=white&style=for-the-badge" alt="PortSwigger Status" /></a><br><br>
+<a href="https://overthewire.org" target="_blank"><img src="https://img.shields.io/badge/OverTheWire-Wargames-yellow?style=for-the-badge" alt="OverTheWire Status" /></a>
 
 </td>
 </tr>

@@ -69,17 +69,6 @@ I am particularly interested in financial infrastructure, autonomous defense sys
 
 </div>
 
-## ⚡ Featured Engineering Artifacts
-
-<p align="center">
-  <a href="https://github.com/highmachs/CacheSculptor">
-    <img src="https://github-readme-stats-highmachs.vercel.app/api/pin/?username=highmachs&repo=CacheSculptor&theme=radical&border_color=00ffff&bg_color=0d1117" alt="CacheSculptor" />
-  </a>
-  <a href="https://github.com/highmachs/AuctionLab">
-    <img src="https://github-readme-stats-highmachs.vercel.app/api/pin/?username=highmachs&repo=AuctionLab&theme=radical&border_color=00ffff&bg_color=0d1117" alt="AuctionLab" />
-  </a>
-</p>
-
 ## 📊 Quick Dev Snapshot
 
 <p align="center">
